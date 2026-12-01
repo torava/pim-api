@@ -25,4 +25,4 @@ Open http://localhost:42809/api-docs/ in browser.
 
 ## Try out
 
-Go to [http://3.71.17.46:42808/api-docs/](http://3.71.17.46:42808/api-docs/)
+Go to [http://63.180.21.29:42808/api-docs/](http://63.180.21.29:42808/api-docs/)
